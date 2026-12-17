@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**KrishKanwar/KrishKanwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Krish Kanwar
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Carnegie Mellon University,
+concentrating in Machine Learning and graduating in May 2028.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests span machine learning, generative AI,
+software engineering, and scientific computing.
+
+## Research Experience
+
+- **Carnegie Mellon University** — Computational neuroscience,
+  fMRI analysis automation, and behavioral data processing.
+- **HHMI Janelia Research Campus** — GPU-based compound-eye
+  simulation, computational vision, and scientific software.
+
+## Selected Projects
+
+- **LofiLDM** — Content-preserving music style transfer
+  using latent diffusion models.
+- **[CompoundRayTest](https://github.com/KrishKanwar/CompoundRayTest)**
+  — Compound-eye simulation workflows and motion detection.
+- **Foundation Model Implementations** — Parameter-efficient
+  fine-tuning, knowledge distillation, and diffusion models.
+- **Systems Programming** — Memory allocation, concurrent
+  file systems, HTTP networking, and Unix process management.
+
+## Technical Skills
+
+- **Languages:** Python, C, Standard ML, Java, JavaScript
+- **Machine Learning:** PyTorch, Hugging Face, scikit-learn
+- **Scientific Computing:** NumPy, pandas, Matplotlib, Nilearn
+- **Developer Tools:** Git, Linux, Docker
+
+## Connect
+
+- [Personal Website](https://krishkanwar.github.io)
+- [Email](mailto:krishkanwar@gmail.com)
